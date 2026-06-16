@@ -1,0 +1,5 @@
+[install]
+# Block dependency lifecycle scripts (postinstall and friends) to reduce
+# supply-chain risk. Add packages to "trustedDependencies" in package.json to
+# allow specific ones if ever needed.
+ignoreScripts = true
